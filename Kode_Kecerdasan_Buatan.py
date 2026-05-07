@@ -1,0 +1,10 @@
+import random
+import math
+
+
+PANJANG_GEN = 10
+PANJANG_KROMOSOM = 20
+UKURAN_POPULASI = 20
+JUMLAH_GENERASI = 50
+PC = 0.8
+PM = 0.1
